@@ -1,0 +1,54 @@
+.
+└── models
+    ├── face-detection-0200
+    │   ├── FP16
+    │   │   ├── face-detection-0200.bin
+    │   │   └── face-detection-0200.xml
+    │   ├── FP16-INT8
+    │   │   ├── face-detection-0200.bin
+    │   │   └── face-detection-0200.xml
+    │   └── FP32
+    │       ├── face-detection-0200.bin
+    │       └── face-detection-0200.xml
+    ├── facial-landmarks-98-detection-0001
+    │   ├── FP16
+    │   │   ├── facial-landmarks-98-detection-0001.bin
+    │   │   └── facial-landmarks-98-detection-0001.xml
+    │   ├── FP16-INT8
+    │   │   ├── facial-landmarks-98-detection-0001.bin
+    │   │   └── facial-landmarks-98-detection-0001.xml
+    │   └── FP32
+    │       ├── facial-landmarks-98-detection-0001.bin
+    │       └── facial-landmarks-98-detection-0001.xml
+    ├── gaze-estimation-adas-0002
+    │   ├── FP16
+    │   │   ├── gaze-estimation-adas-0002.bin
+    │   │   └── gaze-estimation-adas-0002.xml
+    │   ├── FP16-INT8
+    │   │   ├── gaze-estimation-adas-0002.bin
+    │   │   └── gaze-estimation-adas-0002.xml
+    │   └── FP32
+    │       ├── gaze-estimation-adas-0002.bin
+    │       └── gaze-estimation-adas-0002.xml
+    ├── head-pose-estimation-adas-0001
+    │   ├── FP16
+    │   │   ├── head-pose-estimation-adas-0001.bin
+    │   │   └── head-pose-estimation-adas-0001.xml
+    │   ├── FP16-INT8
+    │   │   ├── head-pose-estimation-adas-0001.bin
+    │   │   └── head-pose-estimation-adas-0001.xml
+    │   └── FP32
+    │       ├── head-pose-estimation-adas-0001.bin
+    │       └── head-pose-estimation-adas-0001.xml
+    └── landmarks-regression-retail-0009
+        ├── FP16
+        │   ├── landmarks-regression-retail-0009.bin
+        │   └── landmarks-regression-retail-0009.xml
+        ├── FP16-INT8
+        │   ├── landmarks-regression-retail-0009.bin
+        │   └── landmarks-regression-retail-0009.xml
+        └── FP32
+            ├── landmarks-regression-retail-0009.bin
+            └── landmarks-regression-retail-0009.xml
+
+22 directories, 30 files
